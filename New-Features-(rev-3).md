@@ -265,3 +265,6 @@ key1 = Click on <img/> to go to the next page.
 ```
 
 Proposed solution: Use an XML parser.
+
+References:
+* [HTML parser used for markup in translations breaks self-closing elements](https://github.com/projectfluent/fluent.js/issues/188)
