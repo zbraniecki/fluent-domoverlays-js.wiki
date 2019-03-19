@@ -268,3 +268,20 @@ Proposed solution: Use an XML parser.
 
 References:
 * [HTML parser used for markup in translations breaks self-closing elements](https://github.com/projectfluent/fluent.js/issues/188)
+
+
+## 11. Minimize churn
+
+As a developer, I want to be able to apply translations, including DOM Overlays, while causing as minimal churn and number of mutations on DOM as possible.
+
+That means in particular:
+
+* avoid updating attributes when the value doesn't change
+* avoid removing/adding attributes when value does change
+* avoid removing/adding elements when content doesn't change
+* avoid removing/adding text elements when content of them does change
+* avoid removing/adding elements when only order changes
+
+References:
+* [DOMLocalization can cause attribute churn by removing and re-adding attributes with the same value they had before removal](https://github.com/projectfluent/fluent.js/issues/300)
+* [Avoid Churn PR](https://github.com/zbraniecki/fluent-domoverlays-js/pull/3)
